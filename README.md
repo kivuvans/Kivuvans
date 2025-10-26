@@ -1,13 +1,15 @@
 <!--
   GitHub README Template — ALX Software Engineering Learner
-  Replace ALL-CAPS placeholders with your information.
+  Personalized for: Evans Kivuva
+  Replace any remaining ALL-CAPS placeholders with your specific links or images.
 -->
 
 <div align="center">
-  <h1>Hi 👋, I'm <span style="color:#2b6cb0;">YOUR NAME</span></h1>
-  <p><strong>ALX</strong> [SPECIFY PROGRAM] learner • Backend Engineer in training • Building scalable systems & delightful developer experiences</p>
+  <h1>Hi 👋, I'm <span style="color:#2b6cb0;">Evans Kivuva</span></h1>
+  <p><strong>ALX</strong> software engineering - Back-End Web Pro-Development learner • Backend Engineer in training • Building scalable systems & delightful developer experiences</p>
 
   <!-- Optional: program / badge row -->
+
   <p>
     <img alt="ALX Badge" src="https://img.shields.io/badge/ALX-Software%20Engineering-blue?style=flat-square" />
     <img alt="Status" src="https://img.shields.io/badge/status-active-success?style=flat-square" />
@@ -31,13 +33,13 @@
 <section id="about-me">
   <h2>🌟 About Me</h2>
   <p>
-    I am a learner of the ALX <strong>[SPECIFY PROGRAM]</strong>. I started with software engineering because <em>INSERT WHY YOU STARTED — e.g., I wanted to build products that solve real problems</em>. 
-    I’m passionate about <strong>[INSERT PASSION — e.g., backend systems, distributed systems, developer experience]</strong> and I’m inspired by <em>[INSERT INSPIRATION — e.g., open-source teams, mentors, a problem you care about]</em>.
+    I am a learner of the ALX <strong>software engineering - Back-End Web Pro-Development</strong>. I started with software engineering because <em>I started software engineering because I'm fascinated by the power of logic and creativity to build solutions that solve real-world problems and shape the future.</em>.
+    I’m passionate about <strong>backend systems, building scalable APIs, and creating reliable developer experiences</strong> and I’m inspired by <em>mentors, open-source communities, and products that solve everyday problems at scale</em>.
   </p>
 
-  <p><strong>Vision:</strong> <em>INSERT YOUR VISION — e.g., Build reliable, privacy-first platforms that improve access to services in emerging markets.</em></p>
+  <p><strong>Vision:</strong> <em>To become a highly skilled Backend Engineer who builds scalable systems that improve lives, while continuously learning, collaborating, and contributing to impactful projects.</em></p>
 
-  <p><strong>Project Interests:</strong> I would like to work on <em>INSERT PROJECT TYPES — e.g., scalable APIs, booking platforms, fintech integrations, or developer tools.</em></p>
+  <p><strong>Project Interests:</strong> I would like to work on <em>Airbnb clone project, Ecommerce Project, Affiliate project</em></p>
 </section>
 
 <hr/>
@@ -73,7 +75,33 @@
     <p><strong>Repo:</strong> <a href="https://github.com/YOUR-USERNAME/YOUR-REPO">github.com/YOUR-USERNAME/YOUR-REPO</a></p>
   </article>
 
+  <article>
+    <h3>Ecommerce Project</h3>
+    <p><strong>Overview:</strong> Scalable ecommerce backend focused on product management, catalog search, orders, and payment integration.</p>
+    <p><strong>Highlights:</strong></p>
+    <ul>
+      <li>Product CRUD, search & filtering</li>
+      <li>Order lifecycle & stock management</li>
+      <li>Payment gateway integration and secure checkout</li>
+      <li>Performance optimizations for catalog queries</li>
+    </ul>
+    <p><strong>Repo:</strong> <a href="https://github.com/YOUR-USERNAME/YOUR-REPO">github.com/YOUR-USERNAME/YOUR-REPO</a></p>
+  </article>
+
+  <article>
+    <h3>Affiliate Project</h3>
+    <p><strong>Overview:</strong> Backend for tracking referrals, commissions, and payouts with secure reporting dashboards.</p>
+    <p><strong>Highlights:</strong></p>
+    <ul>
+      <li>Referral links & click tracking</li>
+      <li>Commission calculations & payout scheduling</li>
+      <li>Secure reporting and role-based dashboards</li>
+    </ul>
+    <p><strong>Repo:</strong> <a href="https://github.com/YOUR-USERNAME/YOUR-REPO">github.com/YOUR-USERNAME/YOUR-REPO</a></p>
+  </article>
+
   <!-- Add more projects in the same structure -->
+
 </section>
 
 <hr/>
@@ -179,12 +207,12 @@ jobs:
 
 <section id="contact">
   <h2>📫 Contact & Socials</h2>
-  <p>Email: <a href="mailto:YOUR.EMAIL@example.com">YOUR.EMAIL@example.com</a></p>
-  <p>LinkedIn: <a href="https://linkedin.com/in/YOUR-PROFILE">YOUR PROFILE</a> • Twitter/X: <a href="https://x.com/YOURHANDLE">@YOURHANDLE</a></p>
+  <p>Email: <a href="mailto:kivuvaevans@gmail.com">kivuvaevans@gmail.com</a></p>
+  <p>LinkedIn: <a href="https://linkedin.com/in/kivuvans">kivuvans</a> • Twitter/X: <a href="https://x.com/kivuvans">@kivuvans</a></p>
 </section>
 
 <hr/>
 
 <section id="footer">
-  <p align="center">Built with ❤️ • ALX <strong>[SPECIFY PROGRAM]</strong></p>
+  <p align="center">Built with ❤️ • ALX <strong>software engineering - Back-End Web Pro-Development</strong></p>
 </section>
